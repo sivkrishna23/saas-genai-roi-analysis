@@ -1,0 +1,16 @@
+name,type,complexity,avg_deploy_weeks,avg_productivity_gain_pct,deployment_count,pct_in_production
+Internal Q&A Chatbot,Horizontal,Low,4,10.3,15,26.7
+Email/Document Drafting Copilot,Horizontal,Low,3,8.5,16,50.0
+Meeting Summarization,Horizontal,Low,2,9.5,7,28.6
+Code Assistant / Copilot,Horizontal,Medium,6,5.9,17,29.4
+Employee Onboarding Bot,Horizontal,Low,5,9.7,17,41.2
+Customer Support Automation,Vertical,Medium,10,21.5,10,30.0
+Predictive Churn Analytics,Vertical,High,14,23.5,15,40.0
+Automated Compliance Monitoring,Vertical,High,16,22.4,21,38.1
+Personalized Content Generation,Vertical,Medium,12,21.5,18,22.2
+Fraud Detection Enhancement,Vertical,High,18,20.7,14,50.0
+Clinical Decision Support,Vertical,High,20,22.1,17,41.2
+Revenue Forecasting Agent,Vertical,High,15,20.0,13,30.8
+Supply Chain Optimization,Vertical,High,16,22.3,14,14.3
+Dynamic Pricing Engine,Vertical,Medium,12,22.0,16,43.8
+Automated Report Generation,Vertical,Medium,8,19.8,19,47.4

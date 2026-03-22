@@ -1,0 +1,230 @@
+company_id,company_name,vertical,use_case,use_case_type,complexity,deployment_weeks,productivity_gain_pct,deployment_status,workflow_redesign_score
+1,LearnFlow AI,EdTech,Supply Chain Optimization,Vertical,High,12,14.8,Pilot,2
+1,LearnFlow AI,EdTech,Personalized Content Generation,Vertical,Medium,7,24.5,Scaling,2
+1,LearnFlow AI,EdTech,Code Assistant / Copilot,Horizontal,Medium,7,6.6,Pilot,2
+1,LearnFlow AI,EdTech,Automated Compliance Monitoring,Vertical,High,14,8.6,Scaling,2
+1,LearnFlow AI,EdTech,Internal Q&A Chatbot,Horizontal,Low,4,15.0,Scaling,2
+1,LearnFlow AI,EdTech,Dynamic Pricing Engine,Vertical,Medium,16,8.2,Pilot,2
+1,LearnFlow AI,EdTech,Fraud Detection Enhancement,Vertical,High,25,14.6,Production,2
+2,EduScale Pro,EdTech,Clinical Decision Support,Vertical,High,15,22.8,Production,3
+2,EduScale Pro,EdTech,Fraud Detection Enhancement,Vertical,High,24,30.0,Pilot,3
+2,EduScale Pro,EdTech,Revenue Forecasting Agent,Vertical,High,15,29.9,Production,3
+2,EduScale Pro,EdTech,Predictive Churn Analytics,Vertical,High,13,12.6,Scaling,3
+2,EduScale Pro,EdTech,Personalized Content Generation,Vertical,Medium,9,15.2,Scaling,3
+2,EduScale Pro,EdTech,Dynamic Pricing Engine,Vertical,Medium,8,30.0,Scaling,3
+2,EduScale Pro,EdTech,Customer Support Automation,Vertical,Medium,10,23.5,Production,3
+2,EduScale Pro,EdTech,Code Assistant / Copilot,Horizontal,Medium,8,3.9,Pilot,3
+3,CourseGenius,EdTech,Email/Document Drafting Copilot,Horizontal,Low,3,11.8,Pilot,3
+3,CourseGenius,EdTech,Predictive Churn Analytics,Vertical,High,19,28.8,Pilot,3
+3,CourseGenius,EdTech,Employee Onboarding Bot,Horizontal,Low,5,7.7,Production,3
+4,TutorNova,EdTech,Revenue Forecasting Agent,Vertical,High,22,15.3,Production,2
+4,TutorNova,EdTech,Personalized Content Generation,Vertical,Medium,17,23.5,Pilot,2
+4,TutorNova,EdTech,Dynamic Pricing Engine,Vertical,Medium,12,20.1,Pilot,2
+4,TutorNova,EdTech,Email/Document Drafting Copilot,Horizontal,Low,3,11.4,Production,2
+4,TutorNova,EdTech,Code Assistant / Copilot,Horizontal,Medium,7,2.8,Scaling,2
+4,TutorNova,EdTech,Supply Chain Optimization,Vertical,High,10,14.3,Scaling,2
+5,SkillPath Labs,EdTech,Employee Onboarding Bot,Horizontal,Low,6,20.0,Scaling,5
+5,SkillPath Labs,EdTech,Automated Report Generation,Vertical,Medium,9,38.0,Production,5
+5,SkillPath Labs,EdTech,Meeting Summarization,Horizontal,Low,1,20.0,Pilot,5
+5,SkillPath Labs,EdTech,Code Assistant / Copilot,Horizontal,Medium,5,11.7,Production,5
+5,SkillPath Labs,EdTech,Clinical Decision Support,Vertical,High,13,34.2,Pilot,5
+6,CampusIQ,EdTech,Automated Compliance Monitoring,Vertical,High,11,32.0,Production,5
+6,CampusIQ,EdTech,Supply Chain Optimization,Vertical,High,14,33.1,Pilot,5
+6,CampusIQ,EdTech,Predictive Churn Analytics,Vertical,High,17,27.1,Production,5
+7,StudyMate AI,EdTech,Code Assistant / Copilot,Horizontal,Medium,6,0.4,Scaling,3
+7,StudyMate AI,EdTech,Clinical Decision Support,Vertical,High,27,13.2,Pilot,3
+7,StudyMate AI,EdTech,Automated Report Generation,Vertical,Medium,7,24.0,Pilot,3
+8,LectureLens,EdTech,Customer Support Automation,Vertical,Medium,14,13.5,Pilot,2
+8,LectureLens,EdTech,Automated Report Generation,Vertical,Medium,6,16.3,Production,2
+8,LectureLens,EdTech,Internal Q&A Chatbot,Horizontal,Low,3,7.7,Production,2
+8,LectureLens,EdTech,Automated Compliance Monitoring,Vertical,High,18,26.4,Scaling,2
+8,LectureLens,EdTech,Code Assistant / Copilot,Horizontal,Medium,5,3.1,Production,2
+8,LectureLens,EdTech,Fraud Detection Enhancement,Vertical,High,21,16.7,Production,2
+8,LectureLens,EdTech,Personalized Content Generation,Vertical,Medium,12,14.4,Pilot,2
+8,LectureLens,EdTech,Meeting Summarization,Horizontal,Low,1,8.3,Scaling,2
+9,GradeBoost,EdTech,Meeting Summarization,Horizontal,Low,2,9.1,Scaling,4
+9,GradeBoost,EdTech,Personalized Content Generation,Vertical,Medium,15,21.5,Pilot,4
+9,GradeBoost,EdTech,Email/Document Drafting Copilot,Horizontal,Low,2,15.3,Scaling,4
+10,EdVantage,EdTech,Dynamic Pricing Engine,Vertical,Medium,9,22.5,Production,4
+10,EdVantage,EdTech,Customer Support Automation,Vertical,Medium,6,35.3,Pilot,4
+10,EdVantage,EdTech,Automated Compliance Monitoring,Vertical,High,12,37.7,Pilot,4
+10,EdVantage,EdTech,Clinical Decision Support,Vertical,High,22,29.9,Production,4
+11,ClassroomGPT,EdTech,Automated Compliance Monitoring,Vertical,High,17,28.0,Production,4
+11,ClassroomGPT,EdTech,Automated Report Generation,Vertical,Medium,5,24.5,Production,4
+11,ClassroomGPT,EdTech,Dynamic Pricing Engine,Vertical,Medium,11,21.9,Production,4
+11,ClassroomGPT,EdTech,Clinical Decision Support,Vertical,High,21,29.4,Scaling,4
+11,ClassroomGPT,EdTech,Revenue Forecasting Agent,Vertical,High,17,18.7,Pilot,4
+11,ClassroomGPT,EdTech,Code Assistant / Copilot,Horizontal,Medium,5,15.9,Scaling,4
+11,ClassroomGPT,EdTech,Supply Chain Optimization,Vertical,High,19,20.7,Pilot,4
+12,QuizForge,EdTech,Clinical Decision Support,Vertical,High,19,-1.0,Production,1
+12,QuizForge,EdTech,Personalized Content Generation,Vertical,Medium,17,10.0,Production,1
+12,QuizForge,EdTech,Automated Report Generation,Vertical,Medium,10,8.5,Pilot,1
+12,QuizForge,EdTech,Meeting Summarization,Horizontal,Low,1,8.2,Production,1
+12,QuizForge,EdTech,Internal Q&A Chatbot,Horizontal,Low,5,6.2,Pilot,1
+12,QuizForge,EdTech,Dynamic Pricing Engine,Vertical,Medium,8,19.0,Production,1
+12,QuizForge,EdTech,Revenue Forecasting Agent,Vertical,High,10,8.9,Pilot,1
+12,QuizForge,EdTech,Employee Onboarding Bot,Horizontal,Low,4,0.3,Production,1
+13,MentorMind,EdTech,Personalized Content Generation,Vertical,Medium,17,30.7,Scaling,5
+13,MentorMind,EdTech,Automated Report Generation,Vertical,Medium,5,35.8,Scaling,5
+13,MentorMind,EdTech,Employee Onboarding Bot,Horizontal,Low,4,15.3,Production,5
+14,PeerLearn AI,EdTech,Automated Report Generation,Vertical,Medium,8,36.6,Pilot,5
+14,PeerLearn AI,EdTech,Internal Q&A Chatbot,Horizontal,Low,3,8.9,Scaling,5
+14,PeerLearn AI,EdTech,Dynamic Pricing Engine,Vertical,Medium,16,34.8,Production,5
+14,PeerLearn AI,EdTech,Predictive Churn Analytics,Vertical,High,20,36.1,Production,5
+14,PeerLearn AI,EdTech,Automated Compliance Monitoring,Vertical,High,16,39.0,Pilot,5
+14,PeerLearn AI,EdTech,Code Assistant / Copilot,Horizontal,Medium,4,14.0,Scaling,5
+15,AcademyOS,EdTech,Internal Q&A Chatbot,Horizontal,Low,3,7.1,Pilot,4
+15,AcademyOS,EdTech,Automated Report Generation,Vertical,Medium,10,19.0,Pilot,4
+15,AcademyOS,EdTech,Fraud Detection Enhancement,Vertical,High,13,33.3,Production,4
+15,AcademyOS,EdTech,Clinical Decision Support,Vertical,High,26,23.4,Pilot,4
+15,AcademyOS,EdTech,Employee Onboarding Bot,Horizontal,Low,5,8.8,Pilot,4
+15,AcademyOS,EdTech,Automated Compliance Monitoring,Vertical,High,12,23.6,Production,4
+15,AcademyOS,EdTech,Personalized Content Generation,Vertical,Medium,14,23.8,Scaling,4
+16,PayStream AI,FinTech,Internal Q&A Chatbot,Horizontal,Low,2,14.5,Pilot,3
+16,PayStream AI,FinTech,Supply Chain Optimization,Vertical,High,19,20.7,Production,3
+16,PayStream AI,FinTech,Revenue Forecasting Agent,Vertical,High,17,28.6,Pilot,3
+16,PayStream AI,FinTech,Automated Report Generation,Vertical,Medium,6,20.0,Production,3
+17,VaultIQ,FinTech,Revenue Forecasting Agent,Vertical,High,12,29.5,Pilot,3
+17,VaultIQ,FinTech,Supply Chain Optimization,Vertical,High,21,26.2,Pilot,3
+17,VaultIQ,FinTech,Personalized Content Generation,Vertical,Medium,17,25.8,Scaling,3
+18,LendSmart Pro,FinTech,Clinical Decision Support,Vertical,High,28,24.0,Pilot,3
+18,LendSmart Pro,FinTech,Personalized Content Generation,Vertical,Medium,16,19.4,Production,3
+18,LendSmart Pro,FinTech,Dynamic Pricing Engine,Vertical,Medium,15,22.5,Pilot,3
+18,LendSmart Pro,FinTech,Customer Support Automation,Vertical,Medium,13,8.4,Pilot,3
+19,RiskLens AI,FinTech,Internal Q&A Chatbot,Horizontal,Low,2,13.7,Pilot,5
+19,RiskLens AI,FinTech,Automated Compliance Monitoring,Vertical,High,10,38.7,Scaling,5
+19,RiskLens AI,FinTech,Supply Chain Optimization,Vertical,High,12,33.2,Scaling,5
+20,CompliBot,FinTech,Supply Chain Optimization,Vertical,High,13,23.3,Pilot,3
+20,CompliBot,FinTech,Fraud Detection Enhancement,Vertical,High,22,24.6,Scaling,3
+20,CompliBot,FinTech,Predictive Churn Analytics,Vertical,High,16,20.8,Scaling,3
+20,CompliBot,FinTech,Employee Onboarding Bot,Horizontal,Low,4,5.6,Pilot,3
+21,WealthPilot,FinTech,Internal Q&A Chatbot,Horizontal,Low,2,12.0,Production,3
+21,WealthPilot,FinTech,Supply Chain Optimization,Vertical,High,17,20.8,Pilot,3
+21,WealthPilot,FinTech,Meeting Summarization,Horizontal,Low,1,3.8,Production,3
+21,WealthPilot,FinTech,Predictive Churn Analytics,Vertical,High,12,24.4,Scaling,3
+21,WealthPilot,FinTech,Employee Onboarding Bot,Horizontal,Low,4,15.9,Production,3
+21,WealthPilot,FinTech,Automated Compliance Monitoring,Vertical,High,19,24.8,Production,3
+21,WealthPilot,FinTech,Automated Report Generation,Vertical,Medium,11,15.8,Production,3
+21,WealthPilot,FinTech,Code Assistant / Copilot,Horizontal,Medium,5,8.8,Scaling,3
+22,FraudShield,FinTech,Revenue Forecasting Agent,Vertical,High,9,23.0,Scaling,2
+22,FraudShield,FinTech,Dynamic Pricing Engine,Vertical,Medium,8,12.4,Pilot,2
+22,FraudShield,FinTech,Email/Document Drafting Copilot,Horizontal,Low,3,8.0,Scaling,2
+22,FraudShield,FinTech,Clinical Decision Support,Vertical,High,23,9.6,Production,2
+22,FraudShield,FinTech,Employee Onboarding Bot,Horizontal,Low,4,8.1,Production,2
+22,FraudShield,FinTech,Automated Report Generation,Vertical,Medium,10,26.7,Production,2
+23,CreditMind,FinTech,Fraud Detection Enhancement,Vertical,High,17,25.3,Production,2
+23,CreditMind,FinTech,Clinical Decision Support,Vertical,High,14,21.7,Pilot,2
+23,CreditMind,FinTech,Revenue Forecasting Agent,Vertical,High,9,15.6,Pilot,2
+23,CreditMind,FinTech,Automated Report Generation,Vertical,Medium,7,15.5,Scaling,2
+24,InsurFlow,FinTech,Automated Report Generation,Vertical,Medium,6,13.0,Production,1
+24,InsurFlow,FinTech,Internal Q&A Chatbot,Horizontal,Low,2,10.2,Production,1
+24,InsurFlow,FinTech,Personalized Content Generation,Vertical,Medium,15,18.7,Pilot,1
+24,InsurFlow,FinTech,Clinical Decision Support,Vertical,High,19,17.1,Production,1
+24,InsurFlow,FinTech,Email/Document Drafting Copilot,Horizontal,Low,2,1.6,Production,1
+24,InsurFlow,FinTech,Customer Support Automation,Vertical,Medium,11,12.2,Scaling,1
+25,CapitalEdge,FinTech,Email/Document Drafting Copilot,Horizontal,Low,4,8.2,Scaling,2
+25,CapitalEdge,FinTech,Fraud Detection Enhancement,Vertical,High,13,9.7,Scaling,2
+25,CapitalEdge,FinTech,Employee Onboarding Bot,Horizontal,Low,5,13.7,Scaling,2
+26,TradeVision AI,FinTech,Personalized Content Generation,Vertical,Medium,17,27.4,Scaling,3
+26,TradeVision AI,FinTech,Email/Document Drafting Copilot,Horizontal,Low,3,9.4,Production,3
+26,TradeVision AI,FinTech,Customer Support Automation,Vertical,Medium,6,23.9,Production,3
+26,TradeVision AI,FinTech,Internal Q&A Chatbot,Horizontal,Low,2,11.9,Pilot,3
+26,TradeVision AI,FinTech,Code Assistant / Copilot,Horizontal,Medium,3,8.3,Production,3
+27,RegTech360,FinTech,Automated Report Generation,Vertical,Medium,5,19.8,Production,3
+27,RegTech360,FinTech,Employee Onboarding Bot,Horizontal,Low,7,8.9,Production,3
+27,RegTech360,FinTech,Automated Compliance Monitoring,Vertical,High,17,12.4,Scaling,3
+27,RegTech360,FinTech,Internal Q&A Chatbot,Horizontal,Low,2,4.9,Pilot,3
+27,RegTech360,FinTech,Personalized Content Generation,Vertical,Medium,17,27.2,Production,3
+27,RegTech360,FinTech,Email/Document Drafting Copilot,Horizontal,Low,2,9.4,Production,3
+27,RegTech360,FinTech,Supply Chain Optimization,Vertical,High,20,16.3,Pilot,3
+28,NeoBank Labs,FinTech,Customer Support Automation,Vertical,Medium,11,21.4,Pilot,2
+28,NeoBank Labs,FinTech,Predictive Churn Analytics,Vertical,High,9,20.6,Production,2
+28,NeoBank Labs,FinTech,Dynamic Pricing Engine,Vertical,Medium,14,22.2,Pilot,2
+28,NeoBank Labs,FinTech,Fraud Detection Enhancement,Vertical,High,12,11.6,Production,2
+28,NeoBank Labs,FinTech,Automated Compliance Monitoring,Vertical,High,23,0.5,Scaling,2
+28,NeoBank Labs,FinTech,Code Assistant / Copilot,Horizontal,Medium,7,0.0,Pilot,2
+28,NeoBank Labs,FinTech,Revenue Forecasting Agent,Vertical,High,16,11.9,Production,2
+29,PortfolioGPT,FinTech,Automated Report Generation,Vertical,Medium,10,4.3,Scaling,1
+29,PortfolioGPT,FinTech,Dynamic Pricing Engine,Vertical,Medium,16,13.6,Scaling,1
+29,PortfolioGPT,FinTech,Personalized Content Generation,Vertical,Medium,9,14.9,Scaling,1
+29,PortfolioGPT,FinTech,Email/Document Drafting Copilot,Horizontal,Low,1,4.9,Production,1
+29,PortfolioGPT,FinTech,Code Assistant / Copilot,Horizontal,Medium,6,5.3,Pilot,1
+30,AuditMate,FinTech,Automated Report Generation,Vertical,Medium,6,23.3,Production,2
+30,AuditMate,FinTech,Automated Compliance Monitoring,Vertical,High,18,1.4,Pilot,2
+30,AuditMate,FinTech,Internal Q&A Chatbot,Horizontal,Low,2,11.3,Pilot,2
+30,AuditMate,FinTech,Fraud Detection Enhancement,Vertical,High,16,33.3,Production,2
+30,AuditMate,FinTech,Supply Chain Optimization,Vertical,High,14,19.1,Scaling,2
+31,MedAssist AI,HealthTech,Email/Document Drafting Copilot,Horizontal,Low,2,5.3,Scaling,3
+31,MedAssist AI,HealthTech,Automated Compliance Monitoring,Vertical,High,23,30.0,Pilot,3
+31,MedAssist AI,HealthTech,Dynamic Pricing Engine,Vertical,Medium,8,19.4,Production,3
+32,CareFlow Pro,HealthTech,Predictive Churn Analytics,Vertical,High,19,24.7,Pilot,3
+32,CareFlow Pro,HealthTech,Revenue Forecasting Agent,Vertical,High,13,27.4,Scaling,3
+32,CareFlow Pro,HealthTech,Internal Q&A Chatbot,Horizontal,Low,4,6.7,Production,3
+32,CareFlow Pro,HealthTech,Supply Chain Optimization,Vertical,High,11,24.5,Pilot,3
+32,CareFlow Pro,HealthTech,Clinical Decision Support,Vertical,High,28,20.2,Scaling,3
+32,CareFlow Pro,HealthTech,Automated Compliance Monitoring,Vertical,High,12,16.1,Pilot,3
+32,CareFlow Pro,HealthTech,Dynamic Pricing Engine,Vertical,Medium,15,35.1,Scaling,3
+33,DiagnosIQ,HealthTech,Automated Compliance Monitoring,Vertical,High,10,16.7,Scaling,2
+33,DiagnosIQ,HealthTech,Personalized Content Generation,Vertical,Medium,9,14.4,Pilot,2
+33,DiagnosIQ,HealthTech,Employee Onboarding Bot,Horizontal,Low,3,5.0,Scaling,2
+33,DiagnosIQ,HealthTech,Predictive Churn Analytics,Vertical,High,19,26.7,Production,2
+34,PharmaPilot,HealthTech,Fraud Detection Enhancement,Vertical,High,14,7.3,Pilot,1
+34,PharmaPilot,HealthTech,Employee Onboarding Bot,Horizontal,Low,6,3.8,Pilot,1
+34,PharmaPilot,HealthTech,Code Assistant / Copilot,Horizontal,Medium,3,3.4,Scaling,1
+35,HealthLens,HealthTech,Automated Report Generation,Vertical,Medium,8,12.6,Pilot,1
+35,HealthLens,HealthTech,Automated Compliance Monitoring,Vertical,High,17,8.3,Production,1
+35,HealthLens,HealthTech,Email/Document Drafting Copilot,Horizontal,Low,2,13.4,Production,1
+36,PatientPath AI,HealthTech,Fraud Detection Enhancement,Vertical,High,22,20.6,Pilot,2
+36,PatientPath AI,HealthTech,Email/Document Drafting Copilot,Horizontal,Low,4,10.6,Production,2
+36,PatientPath AI,HealthTech,Clinical Decision Support,Vertical,High,13,22.4,Production,2
+37,ClinicalMind,HealthTech,Supply Chain Optimization,Vertical,High,22,24.1,Pilot,4
+37,ClinicalMind,HealthTech,Predictive Churn Analytics,Vertical,High,18,29.1,Pilot,4
+37,ClinicalMind,HealthTech,Customer Support Automation,Vertical,Medium,9,34.0,Production,4
+37,ClinicalMind,HealthTech,Automated Compliance Monitoring,Vertical,High,15,31.1,Scaling,4
+37,ClinicalMind,HealthTech,Internal Q&A Chatbot,Horizontal,Low,3,16.5,Pilot,4
+38,BioTrack360,HealthTech,Employee Onboarding Bot,Horizontal,Low,5,11.5,Scaling,4
+38,BioTrack360,HealthTech,Clinical Decision Support,Vertical,High,21,31.3,Pilot,4
+38,BioTrack360,HealthTech,Internal Q&A Chatbot,Horizontal,Low,2,8.0,Pilot,4
+38,BioTrack360,HealthTech,Email/Document Drafting Copilot,Horizontal,Low,1,5.7,Production,4
+38,BioTrack360,HealthTech,Dynamic Pricing Engine,Vertical,Medium,10,19.6,Pilot,4
+38,BioTrack360,HealthTech,Automated Compliance Monitoring,Vertical,High,13,27.5,Production,4
+38,BioTrack360,HealthTech,Fraud Detection Enhancement,Vertical,High,19,26.1,Scaling,4
+38,BioTrack360,HealthTech,Revenue Forecasting Agent,Vertical,High,16,23.5,Pilot,4
+39,TeleHealth AI,HealthTech,Email/Document Drafting Copilot,Horizontal,Low,4,14.6,Scaling,2
+39,TeleHealth AI,HealthTech,Predictive Churn Analytics,Vertical,High,10,17.6,Production,2
+39,TeleHealth AI,HealthTech,Code Assistant / Copilot,Horizontal,Medium,5,0.0,Scaling,2
+40,NurseBot Pro,HealthTech,Email/Document Drafting Copilot,Horizontal,Low,3,2.7,Pilot,3
+40,NurseBot Pro,HealthTech,Clinical Decision Support,Vertical,High,14,18.0,Pilot,3
+40,NurseBot Pro,HealthTech,Code Assistant / Copilot,Horizontal,Medium,4,0.2,Pilot,3
+40,NurseBot Pro,HealthTech,Customer Support Automation,Vertical,Medium,12,26.1,Pilot,3
+40,NurseBot Pro,HealthTech,Personalized Content Generation,Vertical,Medium,14,22.0,Pilot,3
+40,NurseBot Pro,HealthTech,Meeting Summarization,Horizontal,Low,2,9.8,Scaling,3
+40,NurseBot Pro,HealthTech,Dynamic Pricing Engine,Vertical,Medium,15,27.6,Production,3
+41,LabGenius,HealthTech,Fraud Detection Enhancement,Vertical,High,20,21.2,Scaling,5
+41,LabGenius,HealthTech,Predictive Churn Analytics,Vertical,High,16,37.4,Scaling,5
+41,LabGenius,HealthTech,Clinical Decision Support,Vertical,High,24,44.0,Production,5
+41,LabGenius,HealthTech,Employee Onboarding Bot,Horizontal,Low,4,10.0,Scaling,5
+42,WellnessIQ,HealthTech,Code Assistant / Copilot,Horizontal,Medium,5,12.6,Production,2
+42,WellnessIQ,HealthTech,Employee Onboarding Bot,Horizontal,Low,5,19.3,Production,2
+42,WellnessIQ,HealthTech,Customer Support Automation,Vertical,Medium,12,17.1,Pilot,2
+43,MedRecord AI,HealthTech,Supply Chain Optimization,Vertical,High,11,20.6,Production,2
+43,MedRecord AI,HealthTech,Personalized Content Generation,Vertical,Medium,17,11.3,Production,2
+43,MedRecord AI,HealthTech,Automated Compliance Monitoring,Vertical,High,12,18.6,Scaling,2
+43,MedRecord AI,HealthTech,Predictive Churn Analytics,Vertical,High,13,8.4,Production,2
+43,MedRecord AI,HealthTech,Code Assistant / Copilot,Horizontal,Medium,6,3.4,Production,2
+43,MedRecord AI,HealthTech,Automated Report Generation,Vertical,Medium,10,9.6,Pilot,2
+43,MedRecord AI,HealthTech,Employee Onboarding Bot,Horizontal,Low,4,1.2,Scaling,2
+44,SurgePlan,HealthTech,Meeting Summarization,Horizontal,Low,1,7.6,Pilot,1
+44,SurgePlan,HealthTech,Email/Document Drafting Copilot,Horizontal,Low,4,3.0,Scaling,1
+44,SurgePlan,HealthTech,Automated Compliance Monitoring,Vertical,High,12,25.2,Production,1
+44,SurgePlan,HealthTech,Automated Report Generation,Vertical,Medium,10,13.5,Pilot,1
+44,SurgePlan,HealthTech,Fraud Detection Enhancement,Vertical,High,13,14.9,Production,1
+44,SurgePlan,HealthTech,Predictive Churn Analytics,Vertical,High,18,10.9,Scaling,1
+44,SurgePlan,HealthTech,Employee Onboarding Bot,Horizontal,Low,4,9.3,Pilot,1
+44,SurgePlan,HealthTech,Revenue Forecasting Agent,Vertical,High,18,9.2,Production,1
+45,RxOptimize,HealthTech,Revenue Forecasting Agent,Vertical,High,19,18.9,Pilot,3
+45,RxOptimize,HealthTech,Dynamic Pricing Engine,Vertical,Medium,12,23.5,Production,3
+45,RxOptimize,HealthTech,Automated Compliance Monitoring,Vertical,High,23,23.1,Production,3
+45,RxOptimize,HealthTech,Predictive Churn Analytics,Vertical,High,17,26.9,Pilot,3
+45,RxOptimize,HealthTech,Personalized Content Generation,Vertical,Medium,10,42.5,Pilot,3
+45,RxOptimize,HealthTech,Clinical Decision Support,Vertical,High,19,15.5,Pilot,3
